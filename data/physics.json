@@ -1,0 +1,422 @@
+[
+  {
+    "id": "phy_01",
+    "subject": "Physics",
+    "topic": "Measurement",
+    "question": "Given below are two statements: Statement I: In a vernier callipers, one vernier scale division is always smaller than one main scale division. Statement II: The vernier constant is given by one main scale division multiplied by the number of vernier scale division.",
+    "options": [
+      "Both Statement I and Statement II are false.",
+      "Statement I is true but Statement II is false.",
+      "Both Statement I and Statement II are true.",
+      "Statement I is false but Statement II is true."
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "phy_02",
+    "subject": "Physics",
+    "topic": "Electrostatics",
+    "question": "A line charge of length $\\frac{a}{2}$ is kept at the center of an edge BC of a cube ABCDEFGH having edge length 'a'. If the density of line is $\\lambda$ per unit length, then the total electric flux through all the faces of the cube will be (Take, $\\epsilon_{0}$ as the free space permittivity)",
+    "options": [
+      "$\\frac{\\lambda a}{8\\epsilon_{0}}$",
+      "$\\frac{\\lambda a}{16\\epsilon_{0}}$",
+      "$\\frac{\\lambda a}{2\\epsilon_{0}}$",
+      "$\\frac{\\lambda a}{4\\epsilon_{0}}$"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "phy_03",
+    "subject": "Physics",
+    "topic": "Current Electricity",
+    "question": "Sliding contact of a potentiometer is in the middle of the potentiometer wire having resistance $R_{p} = 1\\Omega$. An external resistance of $R_{c}=2\\Omega$ is connected via the sliding contact. The current in the circuit is:",
+    "options": [
+      "0.3 A",
+      "1.35 A",
+      "1.0 A",
+      "0.9 A"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "phy_04",
+    "subject": "Physics",
+    "topic": "Wave Optics",
+    "question": "Assertion (A): If Young's double slit experiment is performed in an optically denser medium than air, then the consecutive fringes come closer. Reason (R): The speed of light reduces in an optically denser medium than air while its frequency does not change.",
+    "options": [
+      "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+      "(A) is false but (R) is true.",
+      "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+      "(A) is true but (R) is false."
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "phy_05",
+    "subject": "Physics",
+    "topic": "Thermodynamics",
+    "question": "Two spherical bodies of same materials having radii 0.2 m and 0.8 m are placed in same atmosphere. The temperature of the smaller body is 800 K and temperature of bigger body is 400 K. If the energy radiate from the smaller body is E, the energy radiated from the bigger body is:",
+    "options": [
+      "256 E",
+      "E",
+      "64 E",
+      "16 E"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "phy_06",
+    "subject": "Physics",
+    "topic": "Calorimetry",
+    "question": "An amount of ice of mass $10^{-3}$ kg and temperature $-10^{\\circ}C$ is transformed to vapour of temperature $110^{\\circ}C$ by applying heat. The total amount of work required for this conversion is (given specific heats and latent heats):",
+    "options": [
+      "3022 J",
+      "3043 J",
+      "3003 J",
+      "3024 J"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "phy_07",
+    "subject": "Physics",
+    "topic": "Modern Physics",
+    "question": "An electron in the ground state of the hydrogen atom has the orbital radius of $5.3 \\times 10^{-11}$ m while that for the electron in third excited state is $8.48 \\times 10^{-10}$ m. The ratio of the de Broglie wavelengths of electron in the ground state to that in excited state is:",
+    "options": [
+      "4",
+      "9",
+      "3",
+      "16"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "phy_08",
+    "subject": "Physics",
+    "topic": "Ray Optics",
+    "question": "Three lenses are formed. Considering negligible thickness of each compared to $|R_{1}|$ and $|R_{2}|$, the power of the combination is:",
+    "options": [
+      "$-\\frac{1}{6}(\\frac{1}{|R_{1}|}+\\frac{1}{|R_{2}|})$",
+      "$-\\frac{1}{6}(\\frac{1}{|R_{1}|}-\\frac{1}{|R_{2}|})$",
+      "$\\frac{1}{6}(\\frac{1}{|R_{1}|}+\\frac{1}{|R_{2}|})$",
+      "$\\frac{1}{6}(\\frac{1}{|R_{1}|}-\\frac{1}{|R_{2}|})$"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "phy_09",
+    "subject": "Physics",
+    "topic": "Electrostatics",
+    "question": "An electron enters symmetrically between two parallel and equally but oppositely charged metal plates, each 10 cm length, emerging with horizontal velocity 10 m/s. If the electric field is 9.1 V/cm, the vertical component of velocity is:",
+    "options": [
+      "$1 \\times 10^{6} m/s$",
+      "0",
+      "$16 \\times 10^{6} m/s$",
+      "$16 \\times 10^{4} m/s$"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "phy_10",
+    "subject": "Physics",
+    "topic": "Current Electricity",
+    "question": "Which resistivity ($\\rho$) vs temperature (T) curve is most suitable to be used in wire bound standard resistors?",
+    "options": [
+      "Exponentially increasing curve",
+      "Linearly increasing curve",
+      "Exponentially decreasing curve",
+      "Constant horizontal line"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "phy_11",
+    "subject": "Physics",
+    "topic": "Sound Waves",
+    "question": "A closed organ and an open organ tube filled by two different gases having same bulk modulus but different densities $\\rho_{1}$ and $\\rho_{2}$. The 9th harmonic of closed is identical with 4th harmonic of open. If length of closed is 10 cm and density ratio is $1:16$, length of open tube is:",
+    "options": [
+      "$\\frac{20}{7} cm$",
+      "$\\frac{15}{7} cm$",
+      "$\\frac{20}{9} cm$",
+      "$\\frac{15}{9} cm$"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "phy_12",
+    "subject": "Physics",
+    "topic": "Rotational Motion",
+    "question": "A uniform circular disc of radius 'R' and mass 'M' is rotating about its centre. A small circular part of radius $R/2$ is removed. The moment of inertia of the remaining part is:",
+    "options": [
+      "$\\frac{7}{32}MR^{2}$",
+      "$\\frac{9}{32}MR^{2}$",
+      "$\\frac{17}{32}MR^{2}$",
+      "$\\frac{13}{32}MR^{2}$"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "phy_13",
+    "subject": "Physics",
+    "topic": "Gravitation",
+    "question": "A small point of mass m is placed at 2R from centre of solid sphere M. Force is $F_{1}$. A part of radius R/3 is removed and force is $F_{2}$. The ratio $F_{1}:F_{2}$ is:",
+    "options": [
+      "16:9",
+      "11:10",
+      "12:11",
+      "12:9"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "phy_14",
+    "subject": "Physics",
+    "topic": "Dual Nature of Radiation",
+    "question": "The work functions of Cs and Li are 1.9 eV and 2.5 eV. If light of 550 nm is incident, photoelectric effect is possible for:",
+    "options": [
+      "Li only",
+      "Cs only",
+      "Neither Cs nor Li",
+      "Both Cs and Li"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "phy_15",
+    "subject": "Physics",
+    "topic": "Dimensions",
+    "question": "If B is magnetic field and $\\mu_{0}$ is permeability of free space, then the dimensions of $(B/\\mu_{0})$ is:",
+    "options": [
+      "$MT^{-2}A^{-1}$",
+      "$L^{-1}A$",
+      "$LT^{-2}A^{-1}$",
+      "$ML^{2}T^{-2}A^{-1}$"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "phy_16",
+    "subject": "Physics",
+    "topic": "Ray Optics",
+    "question": "A symmetric thin biconvex lens is cut into four equal parts by two perpendicular planes. If the power of the original lens is 4D, the power of a part of the divided lens is:",
+    "options": [
+      "8D",
+      "4D",
+      "D",
+      "2D"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "phy_17",
+    "subject": "Physics",
+    "topic": "Fluid Mechanics",
+    "question": "A small rigid spherical ball of mass M is dropped in glycerine. The velocity becomes constant. If density of glycerine is half the density of the ball, the viscous force is:",
+    "options": [
+      "$\\frac{3}{2}Mg$",
+      "$\\frac{Mg}{2}$",
+      "Mg",
+      "2 Mg"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "phy_18",
+    "subject": "Physics",
+    "topic": "Errors & Measurements",
+    "question": "The maximum percentage error in the measurement of density of a wire is (Given mass = $0.60 \\pm 0.003$ g, radius = $0.50 \\pm 0.01$ cm, length = $10.00 \\pm 0.05$ cm):",
+    "options": [
+      "4%",
+      "5%",
+      "8%",
+      "7%"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "phy_19",
+    "subject": "Physics",
+    "topic": "Alternating Current",
+    "question": "A series LCR circuit is connected to an alternating source. The current amplitude at resonant frequency is $I_{0}$. If resistance becomes twice its initial value, amplitude of current at resonance will be:",
+    "options": [
+      "$I_{0}$",
+      "$\\frac{I_{0}}{2}$",
+      "$\\frac{I_{0}}{\\sqrt{2}}$",
+      "$2I_{0}$"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "phy_20",
+    "subject": "Physics",
+    "topic": "Electrostatics",
+    "question": "For a short dipole placed at origin, if electric potential and field at axial point A are $V_{0}$ and $E_{0}$, then the potential and field at equatorial point B at distance 2r are:",
+    "options": [
+      "$\\frac{V_{0}}{2}$ and $\\frac{E_{0}}{16}$",
+      "zero and $\\frac{E_{0}}{8}$",
+      "zero and $\\frac{E_{0}}{16}$",
+      "$V_{0}$ and $\\frac{E_{0}}{4}$"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "phy_21",
+    "subject": "Physics",
+    "topic": "Dimensions",
+    "question": "Which one of the following is the correct dimensional formula for the capacitance in F?",
+    "options": [
+      "$[C^{2}M^{-2}L^{2}T^{2}]$",
+      "$[CM^{-2}L^{-2}T^{-2}]$",
+      "$[CM^{-1}L^{-2}T^{2}]$",
+      "$[C^{2}M^{-1}L^{-2}T^{2}]$"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "phy_22",
+    "subject": "Physics",
+    "topic": "Magnetism",
+    "question": "An electron projected perpendicular to a uniform magnetic field B moves in a circle. If Bohr's quantization is applicable, the radius in the first excited state is:",
+    "options": [
+      "$\\sqrt{\\frac{2h}{\\pi eB}}$",
+      "$\\sqrt{\\frac{4h}{\\pi eB}}$",
+      "$\\sqrt{\\frac{h}{2\\pi eB}}$",
+      "$\\sqrt{\\frac{h}{\\pi eB}}$"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "phy_23",
+    "subject": "Physics",
+    "topic": "Thermodynamics",
+    "question": "For a diatomic gas, if $\\gamma_{1}$ is for rigid molecules and $\\gamma_{2}$ is for molecules having vibrational modes, then:",
+    "options": [
+      "$\\gamma_{2} > \\gamma_{1}$",
+      "$\\gamma_{2} = \\gamma_{1}$",
+      "$2\\gamma_{2} = \\gamma_{1}$",
+      "$\\gamma_{2} < \\gamma_{1}$"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "phy_24",
+    "subject": "Physics",
+    "topic": "Electromagnetic Induction",
+    "question": "A rectangular metallic loop is moving out of a uniform magnetic field region with constant speed. The plot of magnitude of induced emf ($\\epsilon$) with time (t) is:",
+    "options": [
+      "Exponentially increasing",
+      "Linearly increasing",
+      "Exponentially decreasing",
+      "Constant horizontal line"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "phy_25",
+    "subject": "Physics",
+    "topic": "Dual Nature of Radiation",
+    "question": "Light of wavelength $\\lambda$ illuminates a metal and max KE is 2 eV. If illuminated by $\\frac{\\lambda}{2}$, max KE is (Work function = 1 eV):",
+    "options": [
+      "2 eV",
+      "6 eV",
+      "5 eV",
+      "3 eV"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "phy_26",
+    "subject": "Physics",
+    "topic": "Oscillations",
+    "question": "Assertion (A): A simple pendulum is taken to a planet of mass 4M and radius 2R. The time period remains same. Reason (R): Mass of the pendulum remains unchanged.",
+    "options": [
+      "Both (A) and (R) are true and (R) is correct explanation",
+      "(A) is true but (R) is false",
+      "(A) is false but (R) is true",
+      "Both (A) and (R) are true but (R) is NOT the correct explanation"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "phy_27",
+    "subject": "Physics",
+    "topic": "Rotational Motion",
+    "question": "The torque due to the force $(2\\hat{i}+\\hat{j}+2\\hat{k})$ about the origin, acting on a particle whose position vector is $(\\hat{i}+\\hat{j}+\\hat{k})$ would be:",
+    "options": [
+      "$\\hat{i}-\\hat{j}+\\hat{k}$",
+      "$\\hat{i}+\\hat{k}$",
+      "$\\hat{i}-\\hat{k}$",
+      "$\\hat{j}-\\hat{k}$"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "phy_28",
+    "subject": "Physics",
+    "topic": "Semiconductors",
+    "question": "To obtain a truth table where output Y is 1 only when inputs A=0, B=0, the logic gate G placed after the inputs should be:",
+    "options": [
+      "NOR Gate",
+      "AND Gate",
+      "NAND Gate",
+      "OR Gate"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "phy_29",
+    "subject": "Physics",
+    "topic": "Work, Energy, Power",
+    "question": "A force $\\vec{F} = 2\\hat{i}+b\\hat{j}+\\hat{k}$ is applied and displacement is $\\hat{i}-2\\hat{j}-\\hat{k}$. The value of b if work done is zero is:",
+    "options": [
+      "0",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "2"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "phy_30",
+    "subject": "Physics",
+    "topic": "Wave Optics",
+    "question": "Assertion (A): In YDSE, fringes produced by red light are closer compared to blue light. Reason (R): Fringe width is directly proportional to wavelength.",
+    "options": [
+      "Both (A) and (R) are true",
+      "(A) is false but (R) is true.",
+      "Both (A) and (R) are true but (R) is NOT explanation",
+      "(A) is true but (R) is false."
+    ],
+    "correctIndex": 1,
+    "image": null
+  }
+]

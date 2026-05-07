@@ -1,0 +1,48 @@
+<!-- html code for index page and login page -->
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenbun | Advanced Mock Tests</title>
+    <link rel="stylesheet" href="styles/index.css">
+    <script src="scripts/bouncer.js"></script>
+</head>
+<body>
+
+    <main class="hero-section">
+        <nav class="navbar">
+            <div class="logo">Kenbun.</div>
+        </nav>
+        
+        <div class="hero-content">
+            <h1>Master Your Exams.</h1>
+            <p>NTA-style mock tests with instant AI-powered analytics.</p>
+            <a href="auth.html" class="cta-button" style="text-decoration: none; display: inline-block;">Start Practicing</a>
+        </div>
+    </main>
+
+    <div id="auth-modal" class="modal-overlay hidden">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h2>Join Kenbun</h2>
+                <button id="btn-close-login" class="close-btn">&times;</button>
+            </div>
+            
+            <form id="auth-form" class="auth-form">
+                <div class="input-group">
+                    <label for="student-name">Full Name</label>
+                    <input type="text" id="student-name" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label for="student-email">Email Address</label>
+                    <input type="email" id="student-email" placeholder="student@university.edu" required>
+                </div>
+                <button type="submit" class="submit-button">Enter Dashboard</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="scripts/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Kenbun</title>
+    <link rel="stylesheet" href="styles/auth.css">
+    <script src="scripts/bouncer.js"></script>
+</head>
+<body>
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="brand">
+                <a href="index.html" class="back-link">&larr; Back</a>
+                <h2>Kenbun.</h2>
+            </div>
+            
+            <div class="auth-toggle">
+                <button id="tab-login" class="toggle-btn active">Log In</button>
+                <button id="tab-signup" class="toggle-btn">Sign Up</button>
+            </div>
+
+            <form id="login-form" class="auth-form">
+                <div class="input-group">
+                    <label for="login-email">Email Address</label>
+                    <input type="email" id="login-email" required>
+                </div>
+                <div class="input-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" required>
+                </div>
+                <button type="submit" class="submit-button">Access Dashboard</button>
+            </form>
+
+            <form id="signup-form" class="auth-form hidden">
+                <div class="input-group">
+                    <label for="signup-name">Full Name</label>
+                    <input type="text" id="signup-name" required>
+                </div>
+                <div class="input-group">
+                    <label for="signup-email">Email Address</label>
+                    <input type="email" id="signup-email" required>
+                </div>
+                <div class="input-group">
+                    <label for="signup-password">Create Password</label>
+                    <input type="password" id="signup-password" required>
+                </div>
+                <div class="input-group">
+                    <label for="student-class">Current Class</label>
+                    <select id="student-class" required>
+                        <option value="" disabled selected>Select your class...</option>
+                        <option value="11th">Class 11</option>
+                        <option value="12th">Class 12</option>
+                        <option value="Dropper">Dropper</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="target-exam">Target Exam</label>
+                    <select id="target-exam" required>
+                        <option value="" disabled selected>Select target exam...</option>
+                        <option value="JEE">JEE</option>
+                        <option value="NEET">NEET</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-button">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="scripts/auth.js"></script>
+</body>
+</html>

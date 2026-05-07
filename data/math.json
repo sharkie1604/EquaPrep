@@ -1,0 +1,422 @@
+[
+  {
+    "id": "math_01",
+    "subject": "Mathematics",
+    "topic": "Relations & Functions",
+    "question": "The number of non-empty equivalence relations on the set {1, 2, 3} is:",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "4"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "math_02",
+    "subject": "Mathematics",
+    "topic": "Straight Lines",
+    "question": "Let the triangle PQR be the image of the triangle with vertices (1,3), (3,1) and (2, 4) in the line $x+2y=2$. If the centroid of $\\Delta PQR$ is the point $(\\alpha, \\beta)$, then $15(\\alpha-\\beta)$ is equal to:",
+    "options": [
+      "24",
+      "19",
+      "21",
+      "22"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "math_03",
+    "subject": "Mathematics",
+    "topic": "Differential Equations",
+    "question": "Let $f:R \\rightarrow R$ be a twice differentiable function such that $f(x+y)=f(x)f(y)$ for all $x, y \\in R$. If $f^{\\prime}(0)=4a$ and f satisfies $f^{\\prime\\prime}(x)-3a f^{\\prime}(x)-f(x)=0$, $a>0$ then the area of the region $R=\\{(x,y)|0 \\le y \\le f(ax), 0 \\le x \\le 2\\}$ is:",
+    "options": [
+      "$e^{2}-1$",
+      "$e^{4}+1$",
+      "$e^{4}-1$",
+      "$e^{2}+1$"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "math_04",
+    "subject": "Mathematics",
+    "topic": "Complex Numbers",
+    "question": "Let $Z_{1}$, $Z_{2}$ and $Z_{3}$ be three complex numbers on the circle $|z|=1$ with $arg(z_{1}) = -\\frac{\\pi}{4}$, $arg(z_{2}) = 0$ and $arg(z_{3}) = \\frac{\\pi}{4}$. If $|z_{1}\\bar{z}_{2} + z_{2}\\bar{z}_{3} + z_{3}\\bar{z}_{1}|^{2} = \\alpha + \\beta\\sqrt{2}$, where $\\alpha, \\beta \\in Z$, then the value of $\\alpha^{2} + \\beta^{2}$ is:",
+    "options": [
+      "24",
+      "41",
+      "31",
+      "29"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "math_05",
+    "subject": "Mathematics",
+    "topic": "Inverse Trigonometry",
+    "question": "Using the principal values of the inverse trigonometric functions, the sum of the maximum and the minimum values of $16((\\sec^{-1}x)^{2} + (\\operatorname{cosec}^{-1}x)^{2})$ is:",
+    "options": [
+      "$24\\pi^{2}$",
+      "$18\\pi^{2}$",
+      "$31\\pi^{2}$",
+      "$22\\pi^{2}$"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "math_06",
+    "subject": "Mathematics",
+    "topic": "Probability",
+    "question": "A coin is tossed three times. Let X denote the number of times a tail follows a head. If $\\mu$ and $\\sigma^{2}$ denote the mean and variance of X, then the value of $64(\\mu+\\sigma^{2})$ is:",
+    "options": [
+      "51",
+      "48",
+      "32",
+      "64"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "math_07",
+    "subject": "Mathematics",
+    "topic": "Sequences and Series",
+    "question": "Let $a_{1}, a_{2}, a_{3}....$ be a G.P. of increasing positive terms. If $a_{1}a_{5} = 28$ and $a_{2} + a_{4} = 29$, then $a_{6}$ is equal to:",
+    "options": [
+      "628",
+      "526",
+      "784",
+      "812"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "math_08",
+    "subject": "Mathematics",
+    "topic": "3D Geometry",
+    "question": "Let $L_{1}: \\frac{x-1}{2}=\\frac{y-2}{3}=\\frac{z-3}{4}$ and $L_{2}: \\frac{x-2}{3}=\\frac{y-4}{4}=\\frac{z-5}{5}$ be two lines. Which of the following points lies on the line of the shortest distance between $L_{1}$ and $L_{2}$?",
+    "options": [
+      "$(-\\frac{5}{3},-7,1)$",
+      "$(2,3,\\frac{1}{3})$",
+      "$(\\frac{8}{3},-1,\\frac{1}{3})$",
+      "$(\\frac{14}{3},-3,\\frac{22}{3})$"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "math_09",
+    "subject": "Mathematics",
+    "topic": "Logarithms",
+    "question": "The product of all solutions of the equation $e^{5(\\log_{x}x)^{2}+3}=x^{8}$, $x>0$, is:",
+    "options": [
+      "$e^{8/5}$",
+      "e",
+      "$e^{2}$",
+      "$e^{4}$"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "math_10",
+    "subject": "Mathematics",
+    "topic": "Sequences and Series",
+    "question": "If $\\sum_{r=1}^{n}T_{r} = \\frac{(2n-1)(2n+1)(2n+3)(2n+5)}{64}$, then $\\lim_{n \\rightarrow \\infty} \\sum_{r=1}^{n}(\\frac{1}{T_{r}})$ is equal to:",
+    "options": [
+      "1",
+      "0",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "math_11",
+    "subject": "Mathematics",
+    "topic": "Permutations and Combinations",
+    "question": "From all the English alphabets, five letters are chosen and are arranged in alphabetical order. The total number of ways, in which the middle letter is 'M', is:",
+    "options": [
+      "14950",
+      "6084",
+      "4356",
+      "5148"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "math_12",
+    "subject": "Mathematics",
+    "topic": "Differential Equations",
+    "question": "Let $x = x(y)$ be the solution of the differential equation $y^{2}dx + (x - \\frac{1}{y})dy = 0$. If $x(1) = 1$, then $x(\\frac{1}{2})$ is:",
+    "options": [
+      "$\\frac{1}{2} + e$",
+      "$\\frac{3}{2} + e$",
+      "$3 - e$",
+      "$3 + e$"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "math_13",
+    "subject": "Mathematics",
+    "topic": "Parabola",
+    "question": "Let the parabola $y=x^{2}+px-3$ meet the coordinate axes at P, Q and R. If the circle with centre (-1,-1) passes through P, Q and R, then the area of $\\Delta PQR$ is:",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "5"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "math_14",
+    "subject": "Mathematics",
+    "topic": "Circles",
+    "question": "A circle C of radius 2 lies in the second quadrant and touches both axes. Let r be the radius of a circle with centre (2, 5) intersecting C at exactly two points. If $r \\in (\\alpha, \\beta)$, then $3\\beta - 2\\alpha$ is:",
+    "options": [
+      "15",
+      "14",
+      "12",
+      "10"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "math_15",
+    "subject": "Mathematics",
+    "topic": "Definite Integration",
+    "question": "Let $f(x) = 7\\tan^{8}x+7\\tan^{6}x-3\\tan^{4}x-3\\tan^{2}x$. If $I_{1}=\\int_{0}^{\\pi/4}f(x)dx$ and $I_{2}=\\int_{0}^{\\pi/4}xf(x)dx$, then $7I_{1}+12I_{2}$ is:",
+    "options": [
+      "$2\\pi$",
+      "$\\pi$",
+      "1",
+      "2"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "math_16",
+    "subject": "Mathematics",
+    "topic": "Binomial Theorem",
+    "question": "Let $\\alpha, \\beta, \\gamma$ and $\\delta$ be the coefficients of $x^{7}, x^{5}, x^{3}$ and $x$ respectively in the expansion of $(x+\\sqrt{x^{3}-1})^{5}+(x-\\sqrt{x^{3}-1})^{5}$, $x>1$. If u and v satisfy $\\alpha u+\\beta v=18$ and $\\gamma u+\\delta v=20$, then $u+v$ equals:",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "8"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "math_17",
+    "subject": "Mathematics",
+    "topic": "Permutations and Combinations",
+    "question": "In a group of 3 girls and 4 boys, there are two boys $B_{1}$ and $B_{2}$. The number of ways they can stand in a queue such that girls stand together, boys stand together, but $B_{1}$ and $B_{2}$ are not adjacent is:",
+    "options": [
+      "144",
+      "72",
+      "96",
+      "120"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "math_18",
+    "subject": "Mathematics",
+    "topic": "Parabola",
+    "question": "Let $P(4, 4\\sqrt{3})$ be a point on parabola $y^{2}=4ax$ and PQ be a focal chord. If M and N are feet of perpendiculars from P and Q on the directrix, area of PQMN is:",
+    "options": [
+      "$\\frac{263\\sqrt{3}}{8}$",
+      "$17\\sqrt{3}$",
+      "$\\frac{343\\sqrt{3}}{8}$",
+      "$\\frac{34\\sqrt{3}}{3}$"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "math_19",
+    "subject": "Mathematics",
+    "topic": "Matrices",
+    "question": "For a $3 \\times 3$ matrix A, $|A|=\\frac{1}{2}$ and $trace(A)=3$. If $B=adj(adj(2A))$, then $|B|+trace(B)$ equals:",
+    "options": [
+      "56",
+      "132",
+      "174",
+      "280"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "math_20",
+    "subject": "Mathematics",
+    "topic": "Sequences and Series",
+    "question": "Suppose number of terms in an A.P. is 2k. If sum of all odd terms is 40, sum of even terms is 55, and the last term exceeds the first by 27, then k is:",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "4"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "math_21",
+    "subject": "Mathematics",
+    "topic": "3D Geometry",
+    "question": "Let a line pass through $P(-2,-1,3)$ and Q, parallel to $3\\hat{i}+2\\hat{j}+2\\hat{k}$. If distance of Q from $R(1,3,3)$ is 5, then the square of the area of $\\Delta PQR$ is:",
+    "options": [
+      "136",
+      "140",
+      "144",
+      "148"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "math_22",
+    "subject": "Mathematics",
+    "topic": "Limits",
+    "question": "If $\\lim_{x \\rightarrow \\infty}((\\frac{e}{1-e})(\\frac{1}{e}-\\frac{x}{1+x}))^{x} = \\alpha$, then the value of $\\frac{\\log_{e}\\alpha}{1+\\log_{e}\\alpha}$ equals:",
+    "options": [
+      "e",
+      "$e^{2}$",
+      "$e^{-1}$",
+      "1"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "math_23",
+    "subject": "Mathematics",
+    "topic": "Application of Derivatives",
+    "question": "Let $f(x) = \\int_{0}^{x^{2}}\\frac{t^{2}-8t+15}{e^{t}}dt, x \\in R$. The numbers of local maximum and local minimum points of f are respectively:",
+    "options": [
+      "2 and 3",
+      "3 and 2",
+      "1 and 3",
+      "2 and 2"
+    ],
+    "correctIndex": 0,
+    "image": null
+  },
+  {
+    "id": "math_24",
+    "subject": "Mathematics",
+    "topic": "3D Geometry",
+    "question": "The perpendicular distance of the line $\\frac{x-1}{2}=\\frac{y+2}{-1}=\\frac{z+3}{2}$ from the point P(2, -10, 1) is:",
+    "options": [
+      "6",
+      "$5\\sqrt{2}$",
+      "$3\\sqrt{5}$",
+      "$4\\sqrt{3}$"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "math_25",
+    "subject": "Mathematics",
+    "topic": "Differential Equations",
+    "question": "If $x=f(y)$ is the solution of the differential equation $(1+y^{2})\\frac{dx}{dy} + (x-2y) = 2e^{\\tan^{-1}y}$ with $f(0)=1$, then $f(\\frac{1}{\\sqrt{3}})$ is:",
+    "options": [
+      "$e^{\\pi/4}$",
+      "$e^{\\pi/12}$",
+      "$e^{\\pi/3}$",
+      "$e^{\\pi/6}$"
+    ],
+    "correctIndex": 3,
+    "image": null
+  },
+  {
+    "id": "math_26",
+    "subject": "Mathematics",
+    "topic": "Indefinite Integration",
+    "question": "If $\\int e^{x}(\\frac{x \\sin^{-1}x}{\\sqrt{1-x^{2}}} + \\frac{\\sin^{-1}x}{(1-x^{2})^{3/2}} + \\frac{x}{1-x^{2}})dx = g(x)+C$, where C is constant, then $g(\\frac{1}{2})$ equals:",
+    "options": [
+      "$\\frac{\\pi}{6}\\sqrt{\\frac{e}{2}}$",
+      "$\\frac{\\pi}{4}\\sqrt{\\frac{e}{2}}$",
+      "$\\frac{\\pi}{6}\\sqrt{\\frac{e}{3}}$",
+      "$\\frac{\\pi}{4}\\sqrt{\\frac{e}{3}}$"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "math_27",
+    "subject": "Mathematics",
+    "topic": "Quadratic Equations",
+    "question": "Let $\\alpha_{\\theta}$ and $\\beta_{\\theta}$ be distinct roots of $2x^{2}+(\\cos\\theta)x - 1 = 0$, $\\theta \\in (0,2\\pi)$. If m and M are min and max of $\\alpha_{\\theta}^{4}+\\beta_{\\theta}^{4}$, then $16(M+m)$ equals:",
+    "options": [
+      "24",
+      "25",
+      "27",
+      "17"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "math_28",
+    "subject": "Mathematics",
+    "topic": "Sets and Relations",
+    "question": "Let A={1,2,3,4} and B={1,4,9,16}. Then the number of many-one functions $f: A \\rightarrow B$ such that $1 \\in f(A)$ is:",
+    "options": [
+      "127",
+      "151",
+      "163",
+      "139"
+    ],
+    "correctIndex": 1,
+    "image": null
+  },
+  {
+    "id": "math_29",
+    "subject": "Mathematics",
+    "topic": "Matrices and Determinants",
+    "question": "If the system of linear equations $x+y+2z=6$, $2x+3y+az=a+1$, $-x-3y+bz=2b$ has infinitely many solutions, then $7a+3b$ is equal to:",
+    "options": [
+      "9",
+      "12",
+      "16",
+      "22"
+    ],
+    "correctIndex": 2,
+    "image": null
+  },
+  {
+    "id": "math_30",
+    "subject": "Mathematics",
+    "topic": "Vectors",
+    "question": "Let $\\vec{a}$ and $\\vec{b}$ be two unit vectors such that the angle between them is $\\pi/3$. If $\\lambda\\vec{a}+2\\vec{b}$ and $3\\vec{a}-\\lambda\\vec{b}$ are perpendicular to each other, then the number of values of $\\lambda$ in [-1, 3] is:",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "correctIndex": 3,
+    "image": null
+  }
+]
