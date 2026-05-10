@@ -12,12 +12,20 @@ body {
 
 /* Navbar */
 .navbar {
+    background-color: white;
+    border-bottom: 1px solid #e2e8f0;
+    /* Centers the inner container */
+    display: flex;
+    justify-content: center; 
+}
+
+.nav-content {
+    /* Locks the navbar to the exact same width as the dashboard grid */
+    width: 90%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 48px;
-    background-color: white;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    padding: 20px;
 }
 
 .logo {
@@ -53,9 +61,10 @@ body {
 
 /* Main Content */
 .dashboard-container {
-    max-width: 1200px;
+    /* Creates identical left/right margins to match the navbar */
     margin: 0 auto;
     padding: 40px 20px;
+    width: 90%;
 }
 
 .dashboard-header {
@@ -116,4 +125,57 @@ body {
     border-radius: 6px;
     font-weight: 600;
     cursor: pointer;
+}
+
+/* Search Bar Styles */
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 4px;
+    width: 100%;
+    max-width: 400px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-container:focus-within {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+#search-input {
+    flex: 1;
+    border: none;
+    padding: 10px 14px;
+    outline: none;
+    font-size: 1rem;
+    background: transparent;
+}
+
+.search-btn {
+    background: #f1f5f9;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+    color: #64748b;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, color 0.2s;
+}
+
+.search-btn:hover {
+    background: #e2e8f0;
+    color: #0f172a;
 }

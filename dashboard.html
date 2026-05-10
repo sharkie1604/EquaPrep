@@ -10,20 +10,31 @@
     <link rel="stylesheet" href="styles/dashboard.css">
 </head>
 <body>
-
+    
     <nav class="navbar">
-        <div class="logo">Kenbun.</div>
-        <div class="nav-links">
-            <span id="user-greeting" class="greeting">Welcome, Student</span>
-            <button id="btn-logout" class="logout-btn">Log Out</button>
+        <div class="nav-content">
+            <div class="logo">Kenbun.</div>
+            <div class="nav-links">
+                <span id="user-greeting" class="greeting">Welcome, Student</span>
+                <button id="btn-logout" class="logout-btn">Log Out</button>
+            </div>
         </div>
     </nav>
 
     <main class="dashboard-container">
         <header class="dashboard-header">
-            <div>
-                <h1>Your Test Suite</h1>
-                <p id="user-target" class="target-text">Loading target...</p>
+            <div class="header-content">
+                <div>
+                    <h1>Your Test Suite</h1>
+                    <p id="user-target" class="target-text">Loading target...</p>
+                </div>
+                
+                <div class="search-container">
+                    <input type="text" id="search-input" placeholder="Search subjects, topics...">
+                    <button id="btn-search" class="search-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+                </div>
             </div>
         </header>
 
