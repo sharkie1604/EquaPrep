@@ -5,10 +5,10 @@
     "topic": "Measurement",
     "question": "Given below are two statements: Statement I: In a vernier callipers, one vernier scale division is always smaller than one main scale division. Statement II: The vernier constant is given by one main scale division multiplied by the number of vernier scale division.",
     "options": [
-      "Both Statement I and Statement II are false.",
-      "Statement I is true but Statement II is false.",
-      "Both Statement I and Statement II are true.",
-      "Statement I is false but Statement II is true."
+    "Both Statement I and Statement II are false.",
+    "Statement I is true but Statement II is false.",
+    "Both Statement I and Statement II are true.",
+    "Statement I is false but Statement II is true."
     ],
     "correctIndex": 1,
     "image": null

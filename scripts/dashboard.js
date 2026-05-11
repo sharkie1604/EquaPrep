@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
         
         const filteredSubjects = allSubjects.filter(sub => {
             return sub.title.toLowerCase().includes(lowerCaseQuery) || 
-                   sub.desc.toLowerCase().includes(lowerCaseQuery);
+                sub.desc.toLowerCase().includes(lowerCaseQuery);
         });
 
         renderGrid(filteredSubjects);
