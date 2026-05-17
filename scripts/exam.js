@@ -336,7 +336,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const finalResults = calculateScore();
         
+        // --- NEW: Package the review data before wiping ---
+        finalResults.userAnswers = userAnswers;
+        finalResults.questionStates = questionStates;
+        finalResults.examFile = currentExamFile; 
+        // ------------------------------------------------
+
         localStorage.setItem('latest_result', JSON.stringify(finalResults));
+        
+        // Security wipe
         localStorage.removeItem('current_exam');
         localStorage.removeItem('exam_session'); 
         
@@ -344,7 +352,8 @@ document.addEventListener('DOMContentLoaded', () => {
             document.exitFullscreen().catch(() => {});
         }
 
-        window.location.href = 'dashboard.html'; 
+        // Make sure this points to analytics now!
+        window.location.href = 'analytics.html'; 
     }
 
     if (btnSubmit) {
@@ -352,7 +361,7 @@ document.addEventListener('DOMContentLoaded', () => {
             submitExam(false);
         });
     }
-    
+     
     document.addEventListener('keydown', (e) => {
         if (document.getElementById('main-exam-view').style.display !== 'flex') return;
 

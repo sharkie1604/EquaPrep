@@ -407,3 +407,59 @@ body {
 .grid-btn.not-answered { background: #d9534f; color: white; clip-path: polygon(0 0, 100% 0, 100% 70%, 70% 100%, 0 100%); border: none; }
 .grid-btn.answered { background: #5cb85c; color: white; clip-path: polygon(10% 0, 100% 0, 90% 100%, 0% 100%); border: none; }
 .grid-btn.marked { background: #5a3286; color: white; border-radius: 50%; border: none; }
+
+
+@media (max-width: 768px) {
+    #main-exam-view {
+        flex-direction: column;
+        position: relative;
+    }
+
+    .left-panel {
+        width: 100%;
+        padding: 10px;
+        padding-bottom: 80px; 
+    }
+
+    .right-panel {
+        position: fixed;
+        top: 60px;
+        right: 0;
+        bottom: 0;
+        width: 85%;
+        max-width: 320px;
+        z-index: 100;
+        box-shadow: -5px 0 20px rgba(0,0,0,0.3);
+        display: none; 
+    }
+
+    .panel-divider {
+        position: fixed;
+        top: 50%;
+        right: 0;
+        width: 35px;
+        height: 70px;
+        background-color: #337ab7;
+        color: white;
+        z-index: 101;
+        border-radius: 8px 0 0 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+        cursor: pointer;
+    }
+
+    .action-buttons {
+        flex-wrap: wrap;
+        gap: 8px;
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    .action-buttons button {
+        flex: 1 1 45%;
+        font-size: 13px;
+        padding: 12px 5px;
+    }
+}
