@@ -3,71 +3,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Join Kenbun</title>
+    <title>EquaPrep | Login</title>
     <link rel="stylesheet" href="styles/auth.css">
     <script src="scripts/bouncer.js"></script>
 </head>
 <body>
+    <main class="auth-wrap paper-stack">
+        <section class="paper-sheet auth-sheet">
+            <div class="paper-content auth-layout">
+                <section class="auth-copy">
+                    <p class="micro-label">Student entry sheet</p>
+                    <h1 class="scribble-title">Write your name on the paper.</h1>
+                    <p class="pencil-copy">
+                        Sign in to continue your mock test trail, or create a fresh notebook for JEE or NEET practice.
+                    </p>
+                </section>
 
-    <div class="auth-container">
-        <div class="auth-card">
-            <div class="brand">
-                <a href="index.html" class="back-link">&larr; Back</a>
-                <h2>Kenbun.</h2>
+                <section class="auth-card" aria-label="Authentication form">
+                    <div class="brand">
+                        <a href="index.html" class="back-link" data-flip-link>Back</a>
+                        <span>
+                            <span class="brand-mark" aria-hidden="true"></span>
+                            EquaPrep.
+                        </span>
+                    </div>
+
+                    <div class="auth-toggle">
+                        <button id="tab-login" class="toggle-btn active" type="button">Log In</button>
+                        <button id="tab-signup" class="toggle-btn" type="button">Sign Up</button>
+                    </div>
+
+                    <form id="login-form" class="auth-form">
+                        <div class="input-group">
+                            <label for="login-email">Email Address</label>
+                            <input type="email" id="login-email" required autocomplete="email">
+                        </div>
+                        <div class="input-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" required autocomplete="current-password">
+                        </div>
+                        <button type="submit" class="submit-button">Access Dashboard</button>
+                        <p class="form-note">Return to your last marked sheet.</p>
+                    </form>
+
+                    <form id="signup-form" class="auth-form hidden">
+                        <div class="input-group">
+                            <label for="signup-name">Full Name</label>
+                            <input type="text" id="signup-name" required autocomplete="name">
+                        </div>
+                        <div class="input-group">
+                            <label for="signup-email">Email Address</label>
+                            <input type="email" id="signup-email" required autocomplete="email">
+                        </div>
+                        <div class="input-group">
+                            <label for="signup-password">Create Password</label>
+                            <input type="password" id="signup-password" required autocomplete="new-password">
+                        </div>
+                        <div class="input-group">
+                            <label for="student-class">Current Class</label>
+                            <select id="student-class" required>
+                                <option value="" disabled selected>Select your class...</option>
+                                <option value="11th">Class 11</option>
+                                <option value="12th">Class 12</option>
+                                <option value="Dropper">Dropper</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label for="target-exam">Target Exam</label>
+                            <select id="target-exam" required>
+                                <option value="" disabled selected>Select target exam...</option>
+                                <option value="JEE">JEE</option>
+                                <option value="NEET">NEET</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="submit-button">Create Account</button>
+                    </form>
+                </section>
             </div>
-            
-            <div class="auth-toggle">
-                <button id="tab-login" class="toggle-btn active">Log In</button>
-                <button id="tab-signup" class="toggle-btn">Sign Up</button>
-            </div>
-
-            <form id="login-form" class="auth-form">
-                <div class="input-group">
-                    <label for="login-email">Email Address</label>
-                    <input type="email" id="login-email" required>
-                </div>
-                <div class="input-group">
-                    <label for="login-password">Password</label>
-                    <input type="password" id="login-password" required>
-                </div>
-                <button type="submit" class="submit-button">Access Dashboard</button>
-            </form>
-
-            <form id="signup-form" class="auth-form hidden">
-                <div class="input-group">
-                    <label for="signup-name">Full Name</label>
-                    <input type="text" id="signup-name" required>
-                </div>
-                <div class="input-group">
-                    <label for="signup-email">Email Address</label>
-                    <input type="email" id="signup-email" required>
-                </div>
-                <div class="input-group">
-                    <label for="signup-password">Create Password</label>
-                    <input type="password" id="signup-password" required>
-                </div>
-                <div class="input-group">
-                    <label for="student-class">Current Class</label>
-                    <select id="student-class" required>
-                        <option value="" disabled selected>Select your class...</option>
-                        <option value="11th">Class 11</option>
-                        <option value="12th">Class 12</option>
-                        <option value="Dropper">Dropper</option>
-                    </select>
-                </div>
-                <div class="input-group">
-                    <label for="target-exam">Target Exam</label>
-                    <select id="target-exam" required>
-                        <option value="" disabled selected>Select target exam...</option>
-                        <option value="JEE">JEE</option>
-                        <option value="NEET">NEET</option>
-                    </select>
-                </div>
-                <button type="submit" class="submit-button">Create Account</button>
-            </form>
-        </div>
-    </div>
+        </section>
+    </main>
 
     <script src="scripts/auth.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script>
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        function flipTo(url) {
+            if (!url || reduceMotion) {
+                window.location.href = url;
+                return;
+            }
+
+            document.body.classList.add("is-transitioning");
+            const turner = document.createElement("div");
+            turner.className = "page-turner";
+            turner.innerHTML = '<div class="page-turner-sheet"></div>';
+            document.body.appendChild(turner);
+
+            if (window.gsap) {
+                gsap.fromTo(
+                    ".page-turner-sheet",
+                    { rotateY: 0, x: 0, opacity: 1 },
+                    {
+                        rotateY: -104,
+                        x: -90,
+                        opacity: 0.25,
+                        duration: 0.68,
+                        ease: "power4.inOut",
+                        transformOrigin: "left center",
+                        onComplete: () => {
+                            window.location.href = url;
+                        }
+                    }
+                );
+            } else {
+                turner.classList.add("flip-out-fallback");
+                window.setTimeout(() => {
+                    window.location.href = url;
+                }, 520);
+            }
+        }
+
+        document.querySelectorAll("[data-flip-link]").forEach((link) => {
+            link.addEventListener("click", (event) => {
+                const href = link.getAttribute("href");
+                if (!href || href.startsWith("#")) return;
+                event.preventDefault();
+                flipTo(href);
+            });
+        });
+
+        document.querySelectorAll("#login-form, #signup-form").forEach((form) => {
+            form.addEventListener("submit", () => {
+                document.body.classList.add("is-transitioning");
+            }, true);
+        });
+
+        if (window.gsap && !reduceMotion) {
+            gsap.from(".paper-sheet", {
+                rotateY: 8,
+                y: 22,
+                opacity: 0,
+                duration: 0.75,
+                ease: "power3.out",
+                transformOrigin: "left center"
+            });
+            gsap.from(".auth-copy, .auth-card", {
+                y: 18,
+                opacity: 0,
+                duration: 0.68,
+                stagger: 0.1,
+                ease: "power3.out",
+                delay: 0.12
+            });
+        }
+    </script>
 </body>
 </html>

@@ -1,137 +1,132 @@
-/* css for landing and signup page */
-/* --- Base Styles --- */
-* {
+@import "global.css";
+
+.landing-sheet {
+    min-height: calc(100vh - 7.5rem);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(19rem, 1.05fr);
+    gap: clamp(1rem, 4vw, 3rem);
+    align-items: center;
+    min-height: calc(100vh - 14rem);
+}
+
+.hero-copy {
+    max-width: 42rem;
+    padding-left: clamp(1rem, 3vw, 2.5rem);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 1.6rem;
+}
+
+.stat-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.7rem;
+}
+
+.stat-row span {
+    min-height: 3.4rem;
+    padding: 0.55rem 0.75rem;
+    border: 2px dashed rgba(52, 49, 43, 0.38);
+    color: var(--graphite-soft);
+    font-family: var(--hand);
+    font-size: 1rem;
+    font-weight: 900;
+}
+
+.stat-row strong {
+    color: var(--graphite);
+    font-size: 1.55rem;
+}
+
+.sketch-arena {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 34rem;
+}
+
+.sketch-arena::before {
+    content: "";
+    position: absolute;
+    inset: 7% 7% 4%;
+    border: 2px dashed rgba(52, 49, 43, 0.22);
+    transform: rotate(2deg);
+}
+
+.equation {
+    position: absolute;
     margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: system-ui, -apple-system, sans-serif;
+    color: rgba(52, 49, 43, 0.5);
+    font-family: var(--hand);
+    font-size: clamp(1.2rem, 2vw, 1.8rem);
+    font-weight: 900;
 }
 
-body {
-    background-color: #f8fafc;
-    color: #0f172a;
+.eq-one {
+    top: 13%;
+    left: 8%;
+    transform: rotate(-8deg);
 }
 
-/* --- Hero Section --- */
-.hero-section {
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
+.eq-two {
+    top: 22%;
+    right: 4%;
+    color: rgba(59, 113, 135, 0.72);
+    transform: rotate(7deg);
 }
 
-.navbar {
-    padding: 24px 48px;
-    font-size: 1.5rem;
-    font-weight: 800;
-    color: #2563eb;
-    letter-spacing: -1px;
+.eq-three {
+    bottom: 13%;
+    left: 13%;
+    color: rgba(83, 124, 83, 0.7);
+    transform: rotate(5deg);
 }
 
-.hero-content {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 20px;
-}
-
-.hero-content h1 {
-    font-size: 4rem;
-    margin-bottom: 16px;
-    letter-spacing: -2px;
-}
-
-.hero-content p {
-    font-size: 1.25rem;
-    color: #64748b;
-    margin-bottom: 32px;
-}
-
-.cta-button {
-    padding: 16px 32px;
-    font-size: 1.1rem;
-    font-weight: 600;
-    background-color: #2563eb;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: background-color 0.2s;
-}
-
-.cta-button:hover { background-color: #1d4ed8; }
-
-/* --- Modal Styles (The Popup) --- */
-.modal-overlay {
+.boot-note {
     position: fixed;
-    top: 0; left: 0; right: 0; bottom: 0;
-    background-color: rgba(15, 23, 42, 0.5); /* Semi-transparent background */
-    backdrop-filter: blur(4px);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    z-index: 100;
-}
-
-.modal-box {
-    background-color: white;
-    padding: 32px;
-    border-radius: 16px;
-    width: 100%;
-    max-width: 400px;
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-}
-
-.modal-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 24px;
-}
-
-.close-btn {
-    background: none;
-    border: none;
-    font-size: 1.5rem;
-    cursor: pointer;
-    color: #64748b;
-}
-
-/* --- Form Styles --- */
-.input-group {
-    margin-bottom: 20px;
-}
-
-.input-group label {
-    display: block;
-    margin-bottom: 8px;
-    font-size: 0.9rem;
-    font-weight: 600;
-}
-
-.input-group input {
-    width: 100%;
-    padding: 12px;
-    border: 1px solid #cbd5e1;
-    border-radius: 8px;
+    right: 1rem;
+    bottom: 1rem;
+    z-index: 30;
+    max-width: 14rem;
+    padding: 1rem;
+    border: 1px solid rgba(84, 62, 34, 0.28);
+    background: #f5df91;
+    box-shadow: 8px 10px 20px rgba(71, 49, 23, 0.16);
+    color: var(--graphite);
+    font-family: var(--hand);
     font-size: 1rem;
+    font-weight: 900;
+    transform: rotate(2deg);
 }
 
-.submit-button {
-    width: 100%;
-    padding: 14px;
-    background-color: #0f172a;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
+@media (max-width: 900px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sketch-arena {
+        min-height: 28rem;
+    }
 }
 
-.submit-button:hover { background-color: #334155; }
+@media (max-width: 620px) {
+    .hero-copy {
+        padding-left: 0.6rem;
+    }
 
-/* --- The Magic Class --- */
-.hidden { display: none !important; }
+    .hollow-character {
+        transform: scale(0.82);
+    }
+
+    .boot-note {
+        display: none;
+    }
+}

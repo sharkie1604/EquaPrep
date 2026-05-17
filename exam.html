@@ -1,1 +1,145 @@
-<!-- html code for exam page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mock Test Engine</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+
+    <link rel="stylesheet" href="styles/exam.css">
+</head>
+<body>
+
+    <header class="brand-header">
+        <div class="brand-logo">
+            <img src="assets/logo.png" alt="Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <span class="logo-text">ASTRA FORGE</span>
+        </div>
+        <div class="brand-tagline">
+            MOCK TESTING ENGINE
+        </div>
+    </header>
+
+    <div id="instructions-view" class="instructions-wrapper">
+        <div class="instructions-content">
+            <h2>Please read the instructions carefully</h2>
+            
+            <div class="instructions-text">
+                <h4>General Instructions:</h4>
+                <ol>
+                    <li>Total duration of the examination is <strong>180 minutes</strong>.</li>
+                    <li>The clock will be set at the server. The countdown timer in the top right corner of screen will display the remaining time available for you to complete the examination. When the timer reaches zero, the examination will end by itself.</li>
+                    <li>The Question Palette displayed on the right side of screen will show the status of each question using one of the following symbols:
+                        <ul style="list-style: none; padding-top: 10px; display: flex; flex-direction: column; gap: 8px;">
+                            <li><span class="badge badge-not-visited">0</span> You have not visited the question yet.</li>
+                            <li><span class="badge badge-not-answered">0</span> You have not answered the question.</li>
+                            <li><span class="badge badge-answered">0</span> You have answered the question.</li>
+                            <li><span class="badge badge-marked">0</span> You have NOT answered the question, but have marked the question for review.</li>
+                        </ul>
+                    </li>
+                    <li>You can click on the "&gt;" arrow which appears to the left of question palette to collapse the question palette thereby maximizing the question window.</li>
+                </ol>
+            </div>
+
+            <div class="declaration-box">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="agree-checkbox">
+                    <span>I have read and understood the instructions. All computer hardware allotted to me are in proper working condition. I agree that in case of not adhering to the instructions, I shall be liable to be debarred from this Test.</span>
+                </label>
+            </div>
+
+            <div class="instructions-footer">
+                <button id="btn-proceed" class="btn btn-save-next proceed-btn" disabled>PROCEED TO EXAM</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-exam-view" style="display: none;">
+        
+        <div class="candidate-info-bar">
+            <div class="candidate-details">
+                <div class="candidate-photo">
+                    <svg viewBox="0 0 24 24" fill="#666"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+                </div>
+                <table class="info-table">
+                    <tr><td>Candidate Name</td><td>: <span id="cand-name">Loading...</span></td></tr>
+                    <tr><td>Exam Name</td><td>: <span id="cand-exam">Mock Test</span></td></tr>
+                    <tr><td>Subject Name</td><td>: <span id="cand-subject" style="color:#337ab7;">Loading...</span></td></tr>
+                    <tr><td>Remaining Time</td><td>: <span id="timer" class="timer-badge">03:00:00</span></td></tr>
+                </table>
+            </div>
+            <div class="language-selector">
+                <select id="lang-select">
+                    <option value="en">English</option>
+                    <option value="hi">Hindi</option>
+                </select>
+            </div>
+        </div>
+
+        <main class="exam-workspace">
+            
+            <section class="left-panel">
+                <div class="question-header-bar">
+                    <h3 id="q-number">Question 1:</h3>
+                    <div class="info-icon">i</div>
+                </div>
+
+                <div class="question-content-area">
+                    <div id="q-text" class="question-text">
+                        Loading question data...
+                    </div>
+                    <div id="options-container" class="options-container">
+                    </div>
+                </div>
+
+                <div class="action-buttons-top">
+                <button id="btn-save-next" class="btn btn-save-next">SAVE & NEXT</button>
+                <button id="btn-clear" class="btn btn-clear">CLEAR</button>
+                <button id="btn-save-mark" class="btn btn-save-mark">SAVE & MARK FOR REVIEW</button>
+                <button id="btn-mark-next" class="btn btn-mark-next">MARK FOR REVIEW & NEXT</button>
+            </div>
+
+            <div class="action-buttons-bottom">
+                <div class="nav-arrows">
+                    <button id="btn-back" class="btn btn-white">&lt;&lt; BACK</button>
+                    <button id="btn-next" class="btn btn-white">NEXT &gt;&gt;</button>
+                </div>
+                <button id="btn-submit" class="btn btn-save-next submit-exam-btn">SUBMIT</button>
+            </div>
+            </section>
+
+            <div class="panel-divider">
+                <div class="collapse-arrow">&gt;</div>
+            </div>
+
+            <aside class="right-panel">
+                <div class="palette-legend">
+                    <div class="legend-row">
+                        <div class="legend-item"><span class="badge badge-not-visited">0</span> Not Visited</div>
+                        <div class="legend-item"><span class="badge badge-not-answered">0</span> Not Answered</div>
+                    </div>
+                    <div class="legend-row">
+                        <div class="legend-item"><span class="badge badge-answered">0</span> Answered</div>
+                        <div class="legend-item"><span class="badge badge-marked">0</span> Marked for Review</div>
+                    </div>
+                    <div class="legend-row single-line">
+                        <div class="legend-item"><span class="badge badge-ans-marked"><span class="dot"></span></span> Answered & Marked for Review</div>
+                    </div>
+                </div>
+
+                <div class="palette-section">
+                    <h4>Section : <span id="section-name">Loading...</span></h4>
+                    <div id="palette-grid" class="palette-grid">
+                    </div>
+                </div>
+            </aside>
+
+        </main>
+    </div>
+
+    <script src="scripts/exam.js"></script>
+</body>
+</html>
