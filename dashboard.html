@@ -1,138 +1,372 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EquaPrep | Dashboard</title>
-    <link rel="stylesheet" href="styles/dashboard.css">
-    <script src="scripts/bouncer.js"></script>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mock Test Dashboard</title>
+
+  <!-- GOOGLE FONTS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="styles/dashboard.css">
+  <script src="scripts/bouncer.js"></script>
+
 </head>
+
 <body>
-    <nav class="paper-nav" aria-label="Dashboard navigation">
-        <a href="dashboard.html" class="brand" aria-label="EquaPrep dashboard">
-            <span class="brand-mark" aria-hidden="true"></span>
-            <span>EquaPrep.</span>
-        </a>
-        <div class="nav-actions">
-            <span id="user-greeting" class="greeting">Welcome, Student</span>
-            <button id="btn-logout" class="logout-btn" type="button">Log Out</button>
+
+  <!-- FLOATING BLOBS -->
+
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+  <div class="blob blob4"></div>
+  <div class="blob blob5"></div>
+  <div class="blob blob6"></div>
+  <div class="blob blob7"></div>
+  <div class="blob blob8"></div>
+  <div class="blob blob9"></div>
+  <div class="blob blob10"></div>
+  <div class="blob blob11"></div>
+  <div class="blob blob12"></div>
+  <div class="blob blob13"></div>
+  <div class="blob blob14"></div>
+
+  <!-- SIDEBAR -->
+
+  <aside class="sidebar">
+
+    <div>
+
+      <!-- LOGO -->
+
+      <div class="logo-area">
+
+        <div class="logo-circle">
+          ✎
         </div>
-    </nav>
 
-    <main class="dashboard-container paper-stack">
-        <section class="paper-sheet dashboard-sheet">
-            <div class="paper-content">
-                <header class="dashboard-header">
-                    <div>
-                        <p class="micro-label">Current test suite</p>
-                        <h1>Your Test Suite</h1>
-                        <p id="user-target" class="target-text">Loading target...</p>
-                    </div>
-                    <div class="search-container" role="search">
-                        <input type="text" id="search-input" placeholder="Search subjects, topics...">
-                        <button id="btn-search" class="search-btn" type="button" aria-label="Search tests">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-                        </button>
-                    </div>
-                </header>
+        <div class="logo-text">
+          MockNest
+        </div>
 
-                <p class="dashboard-note">Pick a subject slip. Your search narrows the paper stack.</p>
-                <div id="subject-grid" class="grid-container"></div>
-            </div>
-        </section>
-    </main>
+      </div>
 
-    <script src="scripts/dashboard.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script>
-        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      <!-- NAVIGATION -->
 
-        function flipTo(url) {
-            if (!url || reduceMotion) {
-                window.location.href = url;
-                return;
-            }
+      <div class="nav-links">
 
-            document.body.classList.add("is-transitioning");
-            const turner = document.createElement("div");
-            turner.className = "page-turner";
-            turner.innerHTML = '<div class="page-turner-sheet"></div>';
-            document.body.appendChild(turner);
+        <a href="dashboard.html" class="nav-item active">
+          <span>🏠</span>
+          <p>Dashboard</p>
+        </a>
 
-            if (window.gsap) {
-                gsap.fromTo(
-                    ".page-turner-sheet",
-                    { rotateY: 0, x: 0, opacity: 1 },
-                    {
-                        rotateY: -104,
-                        x: -90,
-                        opacity: 0.25,
-                        duration: 0.68,
-                        ease: "power4.inOut",
-                        transformOrigin: "left center",
-                        onComplete: () => {
-                            window.location.href = url;
-                        }
-                    }
-                );
-            } else {
-                turner.classList.add("flip-out-fallback");
-                window.setTimeout(() => {
-                    window.location.href = url;
-                }, 520);
-            }
+        <a href="#subject-grid" class="nav-item">
+          <span>📚</span>
+          <p>Subjects</p>
+        </a>
+
+        <a href="#subject-grid" class="nav-item">
+          <span>📝</span>
+          <p>Mock Tests</p>
+        </a>
+
+        <a href="analytics.html" class="nav-item">
+          <span>📊</span>
+          <p>Analytics</p>
+        </a>
+
+        <a href="pro.html" class="nav-item">
+          <span>🤓</span>
+          <p>Profile</p>
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- PROFILE -->
+
+    <div class="profile-box">
+
+      <div class="profile-avatar" id="user-avatar-initial">
+        D
+      </div>
+
+      <div>
+
+        <h4 id="user-greeting">
+          Welcome, <strong>Divya</strong>
+        </h4>
+
+        <p id="user-target" data-user-target>
+          Class 12 | Target: JEE
+        </p>
+
+      </div>
+
+    </div>
+
+  </aside>
+
+  <!-- DASHBOARD -->
+
+  <main class="dashboard">
+
+    <!-- TOPBAR -->
+
+    <div class="topbar">
+
+      <div class="welcome-area">
+
+        <h1>
+          Ready to Study Today?
+        </h1>
+
+        <p data-user-target>
+          Class 12 | Target: JEE
+        </p>
+
+      </div>
+
+      <button id="btn-logout">
+        Logout
+      </button>
+
+    </div>
+
+    <!-- SEARCH -->
+
+    <div class="search-wrapper">
+
+      <input
+        type="text"
+        id="search-input"
+        placeholder="Search subjects or mock tests..."
+      >
+
+      <button id="btn-search">
+        🔍
+      </button>
+
+    </div>
+
+    <!-- NOTEBOOK SECTION -->
+
+    <div class="section-title">
+      <h2>Your Study Notebooks</h2>
+    </div>
+
+    <!-- NOTEBOOK SCROLL -->
+
+    <div class="notebook-scroll">
+
+      <!-- NOTEBOOK 1 -->
+
+      <div class="notebook">
+
+        <div class="notebook-image">
+          <img src="notegreen.png" alt="Mathematics">
+        </div>
+
+        <div class="paper-label">
+
+          <div class="subject-icon">📐</div>
+
+          <h3>Mathematics</h3>
+
+        </div>
+
+        <p>
+          Algebra, Calculus, Geometry and formulas
+          neatly organised for practice.
+        </p>
+
+      </div>
+
+      <!-- NOTEBOOK 2 -->
+
+      <div class="notebook">
+
+        <div class="notebook-image">
+          <img src="notegreen.png" alt="Physics">
+        </div>
+
+        <div class="paper-label">
+
+          <div class="subject-icon">⚛️</div>
+
+          <h3>Physics</h3>
+
+        </div>
+
+        <p>
+          Motion, energy, electricity and conceptual
+          mock tests for preparation.
+        </p>
+
+      </div>
+
+      <!-- NOTEBOOK 3 -->
+
+      <div class="notebook">
+
+        <div class="notebook-image">
+          <img src="notegreen.png" alt="Chemistry">
+        </div>
+
+        <div class="paper-label">
+
+          <div class="subject-icon">🧪</div>
+
+          <h3>Chemistry</h3>
+
+        </div>
+
+        <p>
+          Organic, inorganic and reactions arranged
+          like classroom notes.
+        </p>
+
+      </div>
+
+      <!-- NOTEBOOK 4 -->
+
+      <div class="notebook">
+
+        <div class="notebook-image">
+          <img src="notegreen.png" alt="Biology">
+        </div>
+
+        <div class="paper-label">
+
+          <div class="subject-icon">🌿</div>
+
+          <h3>Biology</h3>
+
+        </div>
+
+        <p>
+          Diagrams, concepts and revision mock tests
+          in a calm notebook layout.
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- SUBJECT GRID -->
+
+    <div id="subject-grid">
+
+      <!-- CARD 1 -->
+
+      <div class="subject-card">
+
+        <div class="card-title">
+          📐 Mathematics
+        </div>
+
+        <div class="card-meta">
+          Calculus, Algebra, Trigonometry and chapter wise mock tests.
+        </div>
+
+        <button class="start-btn">
+          Take Mock Test
+        </button>
+
+      </div>
+
+      <!-- CARD 2 -->
+
+      <div class="subject-card">
+
+        <div class="card-title">
+          ⚛️ Physics
+        </div>
+
+        <div class="card-meta">
+          Mechanics, Thermodynamics, Waves and conceptual questions.
+        </div>
+
+        <button class="start-btn">
+          Take Mock Test
+        </button>
+
+      </div>
+
+      <!-- CARD 3 -->
+
+      <div class="subject-card">
+
+        <div class="card-title">
+          🧪 Chemistry
+        </div>
+
+        <div class="card-meta">
+          Organic, Physical and Inorganic chemistry practice tests.
+        </div>
+
+        <button class="start-btn">
+          Take Mock Test
+        </button>
+
+      </div>
+
+      <!-- CARD 4 -->
+
+      <div class="subject-card">
+
+        <div class="card-title">
+          🌿 Biology
+        </div>
+
+        <div class="card-meta">
+          Botany, Zoology, diagrams and revision test series.
+        </div>
+
+        <button class="start-btn">
+          Take Mock Test
+        </button>
+
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- JS -->
+
+  <script src="scripts/dashboard.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const userString = localStorage.getItem('user');
+      if (!userString) return;
+
+      try {
+        const user = JSON.parse(userString);
+        document.querySelectorAll('[data-user-target]').forEach((target) => {
+          target.innerText = `Class ${user.grade} | Target: ${user.exam}`;
+        });
+
+        const avatar = document.getElementById('user-avatar-initial');
+        if (avatar && user.name) {
+          avatar.innerText = user.name.trim().charAt(0).toUpperCase();
         }
+      } catch (error) {}
+    });
+  </script>
 
-        const originalStartExam = window.startExam;
-        window.startExam = function(subjectFile) {
-            if (typeof originalStartExam === "function") {
-                localStorage.setItem("current_exam", subjectFile);
-            }
-            flipTo("exam.html");
-        };
-
-        const logoutButton = document.getElementById("btn-logout");
-        if (logoutButton) {
-            logoutButton.addEventListener("click", (event) => {
-                event.preventDefault();
-                event.stopImmediatePropagation();
-                localStorage.removeItem("user");
-                flipTo("index.html");
-            }, true);
-        }
-
-        if (window.gsap && !reduceMotion) {
-            gsap.from(".paper-sheet", {
-                rotateY: 8,
-                y: 22,
-                opacity: 0,
-                duration: 0.75,
-                ease: "power3.out",
-                transformOrigin: "left center"
-            });
-            gsap.from(".dashboard-header, .dashboard-note", {
-                y: 16,
-                opacity: 0,
-                duration: 0.62,
-                stagger: 0.08,
-                ease: "power3.out",
-                delay: 0.12
-            });
-
-            const grid = document.getElementById("subject-grid");
-            if (grid) {
-                const observer = new MutationObserver(() => {
-                    gsap.from(".subject-card", {
-                        y: 18,
-                        opacity: 0,
-                        duration: 0.45,
-                        stagger: 0.06,
-                        ease: "power3.out"
-                    });
-                });
-                observer.observe(grid, { childList: true });
-            }
-        }
-    </script>
 </body>
+
 </html>

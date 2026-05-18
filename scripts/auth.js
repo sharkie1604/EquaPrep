@@ -1,6 +1,11 @@
-//js for signup and authentication
 document.addEventListener('DOMContentLoaded', () => {
     
+    // Auto-redirect if already logged in
+    if(localStorage.getItem('user')) {
+        window.location.href = 'dashboard.html';
+        return;
+    }
+
     const tabLogin = document.getElementById('tab-login');
     const tabSignup = document.getElementById('tab-signup');
     const formLogin = document.getElementById('login-form');
@@ -43,12 +48,14 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
 
-            const newUser = { name, email, password, grade: studentClass, exam: targetExam };
+            // Initialize user with empty college field for profile page to use later
+            const newUser = { name, email, password, grade: studentClass, exam: targetExam, college: "" };
             
             usersDB.push(newUser);
             localStorage.setItem('users_db', JSON.stringify(usersDB));
-
             localStorage.setItem('user', JSON.stringify(newUser));
+            
+            // Redirect to the Dashboard
             window.location.href = 'dashboard.html';
         });
     }
@@ -61,7 +68,6 @@ document.addEventListener('DOMContentLoaded', () => {
             const password = document.getElementById('login-password').value;
 
             const usersDB = getUsersDB();
-
             const foundUser = usersDB.find(u => u.email === email);
 
             if (!foundUser) {
@@ -75,6 +81,8 @@ document.addEventListener('DOMContentLoaded', () => {
             }
 
             localStorage.setItem('user', JSON.stringify(foundUser));
+            
+            // Redirect to the Dashboard
             window.location.href = 'dashboard.html';
         });
     }

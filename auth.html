@@ -1,162 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EquaPrep | Login</title>
-    <link rel="stylesheet" href="styles/auth.css">
-    <script src="scripts/bouncer.js"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EquaPrep | Auth</title>
+  
+  <link rel="stylesheet" href="styles/auth.css" />
+  
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.14/dist/dotlottie-wc.js" type="module"></script>
+  <link href="https://fonts.cdnfonts.com/css/chalk" rel="stylesheet">
 </head>
 <body>
-    <main class="auth-wrap paper-stack">
-        <section class="paper-sheet auth-sheet">
-            <div class="paper-content auth-layout">
-                <section class="auth-copy">
-                    <p class="micro-label">Student entry sheet</p>
-                    <h1 class="scribble-title">Write your name on the paper.</h1>
-                    <p class="pencil-copy">
-                        Sign in to continue your mock test trail, or create a fresh notebook for JEE or NEET practice.
-                    </p>
-                </section>
 
-                <section class="auth-card" aria-label="Authentication form">
-                    <div class="brand">
-                        <a href="index.html" class="back-link" data-flip-link>Back</a>
-                        <span>
-                            <span class="brand-mark" aria-hidden="true"></span>
-                            EquaPrep.
-                        </span>
-                    </div>
+  <div class="blob blob1"></div>
+  <div class="blob blob2"></div>
+  <div class="blob blob3"></div>
+  <div class="blob dark-blob1"></div>
+  <div class="blob dark-blob2"></div>
+  <div class="blob dark-blob3"></div>
 
-                    <div class="auth-toggle">
-                        <button id="tab-login" class="toggle-btn active" type="button">Log In</button>
-                        <button id="tab-signup" class="toggle-btn" type="button">Sign Up</button>
-                    </div>
+  <div class="board-container">
+    
+    <div class="lottie-character">
+      <dotlottie-wc
+        src="https://lottie.host/87b3f715-77e1-4f78-bf8d-3118b6f59d20/K2YP4lvVMj.lottie"
+        autoplay
+        loop
+        speed="1"
+        renderConfig='{"devicePixelRatio":2}'>
+      </dotlottie-wc>
+    </div>
 
-                    <form id="login-form" class="auth-form">
-                        <div class="input-group">
-                            <label for="login-email">Email Address</label>
-                            <input type="email" id="login-email" required autocomplete="email">
-                        </div>
-                        <div class="input-group">
-                            <label for="login-password">Password</label>
-                            <input type="password" id="login-password" required autocomplete="current-password">
-                        </div>
-                        <button type="submit" class="submit-button">Access Dashboard</button>
-                        <p class="form-note">Return to your last marked sheet.</p>
-                    </form>
+    <div class="left-section">
+      <div class="left-content">
+        <h1>
+          Welcome <br />
+          Student
+        </h1>
+        <p>
+          Your digital classroom for focused
+          and peaceful learning.
+        </p>
+      </div>
+    </div>
 
-                    <form id="signup-form" class="auth-form hidden">
-                        <div class="input-group">
-                            <label for="signup-name">Full Name</label>
-                            <input type="text" id="signup-name" required autocomplete="name">
-                        </div>
-                        <div class="input-group">
-                            <label for="signup-email">Email Address</label>
-                            <input type="email" id="signup-email" required autocomplete="email">
-                        </div>
-                        <div class="input-group">
-                            <label for="signup-password">Create Password</label>
-                            <input type="password" id="signup-password" required autocomplete="new-password">
-                        </div>
-                        <div class="input-group">
-                            <label for="student-class">Current Class</label>
-                            <select id="student-class" required>
-                                <option value="" disabled selected>Select your class...</option>
-                                <option value="11th">Class 11</option>
-                                <option value="12th">Class 12</option>
-                                <option value="Dropper">Dropper</option>
-                            </select>
-                        </div>
-                        <div class="input-group">
-                            <label for="target-exam">Target Exam</label>
-                            <select id="target-exam" required>
-                                <option value="" disabled selected>Select target exam...</option>
-                                <option value="JEE">JEE</option>
-                                <option value="NEET">NEET</option>
-                            </select>
-                        </div>
-                        <button type="submit" class="submit-button">Create Account</button>
-                    </form>
-                </section>
-            </div>
-        </section>
-    </main>
+    <div class="right-section">
+      <div class="notebook">
+        
+        <div class="tabs">
+          <button id="tab-login" class="active">Login</button>
+          <button id="tab-signup">Sign Up</button>
+        </div>
 
-    <script src="scripts/auth.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script>
-        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        <form id="login-form">
+          <div class="input-group">
+            <label>Email</label>
+            <input type="email" id="login-email" placeholder="Enter your email" required />
+          </div>
+          <div class="input-group">
+            <label>Password</label>
+            <input type="password" id="login-password" placeholder="Enter your password" required />
+          </div>
+          <button type="submit" class="submit-btn">Login</button>
+        </form>
 
-        function flipTo(url) {
-            if (!url || reduceMotion) {
-                window.location.href = url;
-                return;
-            }
+        <form id="signup-form" class="hidden">
+          <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" id="signup-name" placeholder="Enter your full name" required />
+          </div>
+          <div class="input-group">
+            <label>Email</label>
+            <input type="email" id="signup-email" placeholder="Enter your email" required />
+          </div>
+          <div class="input-group">
+            <label>Password</label>
+            <input type="password" id="signup-password" placeholder="Create password" required />
+          </div>
+          <div class="input-group">
+            <label>Class</label>
+            <select id="student-class" required>
+              <option value="11th">11th</option>
+              <option value="12th">12th</option>
+              <option value="Dropper">Dropper</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label>Target Exam</label>
+            <select id="target-exam" required>
+              <option value="JEE">JEE</option>
+              <option value="NEET">NEET</option>
+            </select>
+          </div>
+          <button type="submit" class="submit-btn">Create Account</button>
+        </form>
 
-            document.body.classList.add("is-transitioning");
-            const turner = document.createElement("div");
-            turner.className = "page-turner";
-            turner.innerHTML = '<div class="page-turner-sheet"></div>';
-            document.body.appendChild(turner);
+      </div>
+    </div>
+  </div>
 
-            if (window.gsap) {
-                gsap.fromTo(
-                    ".page-turner-sheet",
-                    { rotateY: 0, x: 0, opacity: 1 },
-                    {
-                        rotateY: -104,
-                        x: -90,
-                        opacity: 0.25,
-                        duration: 0.68,
-                        ease: "power4.inOut",
-                        transformOrigin: "left center",
-                        onComplete: () => {
-                            window.location.href = url;
-                        }
-                    }
-                );
-            } else {
-                turner.classList.add("flip-out-fallback");
-                window.setTimeout(() => {
-                    window.location.href = url;
-                }, 520);
-            }
-        }
-
-        document.querySelectorAll("[data-flip-link]").forEach((link) => {
-            link.addEventListener("click", (event) => {
-                const href = link.getAttribute("href");
-                if (!href || href.startsWith("#")) return;
-                event.preventDefault();
-                flipTo(href);
-            });
-        });
-
-        document.querySelectorAll("#login-form, #signup-form").forEach((form) => {
-            form.addEventListener("submit", () => {
-                document.body.classList.add("is-transitioning");
-            }, true);
-        });
-
-        if (window.gsap && !reduceMotion) {
-            gsap.from(".paper-sheet", {
-                rotateY: 8,
-                y: 22,
-                opacity: 0,
-                duration: 0.75,
-                ease: "power3.out",
-                transformOrigin: "left center"
-            });
-            gsap.from(".auth-copy, .auth-card", {
-                y: 18,
-                opacity: 0,
-                duration: 0.68,
-                stagger: 0.1,
-                ease: "power3.out",
-                delay: 0.12
-            });
-        }
-    </script>
+  <script src="scripts/auth.js"></script>
 </body>
 </html>
