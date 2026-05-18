@@ -1,163 +1,528 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EquaPrep | JEE and NEET Mock Notebook</title>
-    <link rel="stylesheet" href="styles/index.css">
-    <script src="scripts/bouncer.js"></script>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>gridlines</title>
+
+  <link rel="stylesheet" href="styles/index.css" />
+
+  <script
+    src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.9.14/dist/dotlottie-wc.js"
+    type="module"
+  ></script>
 </head>
+
 <body>
-    <nav class="paper-nav" aria-label="Primary navigation">
-        <a href="index.html" class="brand" aria-label="EquaPrep home">
-            <span class="brand-mark" aria-hidden="true"></span>
-            <span>EquaPrep.</span>
-        </a>
-        <div class="nav-actions">
-            <a href="auth.html" class="paper-link" data-flip-link>Login</a>
-            <a href="auth.html" class="paper-link" data-flip-link>Start practice</a>
+
+  <div id="preloader">
+
+<div class="math-bg">
+      <span>E = mc²</span>
+      <span>∫ x² dx = x³/3 + C</span>
+      <span>H₂O + CO₂ ⇌ H₂CO₃</span>
+      <span>Adenine ≡ Thymine</span>
+      <span>F = m · a</span>
+      <span>lim (x→0) sin(x)/x = 1</span>
+      <span>pH = -log[H⁺]</span>
+      <span>Guanine ≡ Cytosine</span>
+      <span>λ = v / f</span>
+      <span>i² = -1</span>
+      <span>∮ E · dA = Q / ε₀</span>
+      <span>σ = √(∑(x - μ)² / N)</span>
+      <span>[A][X] = [B]</span>
+
+      <span>e^(iπ) + 1 = 0</span>
+      <span>C₆H₁₂O₆ + 6O₂ → 6CO₂</span>
+      <span>DNA → RNA → Protein</span>
+      <span>V = I · R</span>
+      <span>∇ × E = -∂B/∂t</span>
+      <span>Na⁺ + Cl⁻ → NaCl</span>
+      <span>C₆H₁₂O₆ (Glucose)</span>
+      <span>Pv = nRT</span>
+      <span>∑ (n=1 to ∞) 1/n² = π²/6</span>
+      <span>O(n log n)</span>
+      <span>∂u/∂t = α(∂²u/∂x²)</span>
+      <span>λ · ν = c</span>
+      <span>¬(P ∧ Q)  ¬P ∨ ¬Q</span>
+
+      <span>R = 8.314 J/(mol·K)</span>
+      <span>ATP ⇌ ADP + Pi</span>
+      <span>f = 1 / T</span>
+      <span>[f(x+h)-f(x)]/h</span>
+      <span>Ka = [H⁺][A⁻] / [HA]</span>
+      <span>Transcription (5'→3')</span>
+      <span>∮ B · dl = μ₀ I</span>
+      <span>x = [-b ± √(b²-4ac)]/2a</span>
+      <span>2H₂ + O₂ → 2H₂O</span>
+      <span>ψ(x,t)</span>
+      <span>log₂(N) + C</span>
+      <span>w · x + b = 0</span>
+      <span>ΔG = ΔH - TΔS</span>
+
+      <span>Krebs Cycle (TCA)</span>
+      <span>Δp · Δx ≥ ℏ/2</span>
+      <span>A = πr²</span>
+      <span>CH₄ + 2O₂ → CO₂</span>
+      <span>Photosystem II (P680)</span>
+      <span>G = 6.674×10⁻¹¹</span>
+      <span>logₑ(x) = ln(x)</span>
+      <span>2H₂O → 2H₂ + O₂</span>
+      <span>RNA Polymerase II</span>
+      <span>c² = a² + b²</span>
+      <span>ΔH = ΔU + PΔV</span>
+      <span>d/dx (e^x) = e^x</span>
+      <span>∮ E · dl = -dΦ_B/dt</span>
+    </div>
+
+    <div class="character-container">
+
+      <div class="student-character">
+        <dotlottie-wc
+          src="https://lottie.host/a5f60230-c13b-4cb6-801e-827d7643c6dc/UCUkU47AGw.lottie"
+          autoplay
+          loop
+        ></dotlottie-wc>
+      </div>
+
+      <div class="loading-bar-container">
+        <div class="loading-bar-progress"></div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <header class="site-header">
+
+    <div class="site-logo">
+      gridlines
+    </div>
+
+    <div class="nav-right">
+      <a href="auth.html" class="signup-btn">
+        Sign up
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+  </header>
+
+  <div class="chromatic-bg-canvas"></div>
+
+  <main class="scroll-stack-wrapper">
+
+    <section class="hero-viewport">
+
+      <div class="hero-content-container scroll-animated-text">
+
+        <h1 class="hero-title">
+          YOUR DREAM COLLEGE
+          <br />
+          SHOULDN'T HAVE A
+          <br />
+          PRICE TAG
+        </h1>
+
+        <p class="hero-subtitle">
+          Start practicing for free for
+          <span
+            id="rotating-word"
+            class="word-highlight"
+          >
+            JEE
+          </span>
+        </p>
+
+      </div>
+
+      <div class="lottie-sequencer-layer">
+
+        <div
+          class="lottie-pos pos-bottom-right"
+          data-index="0"
+        >
+          <dotlottie-wc
+            src="https://lottie.host/cb287d4b-813f-4936-82d6-d4ff82723547/JLvRZ6WKDK.lottie"
+            autoplay
+            loop="false"
+          ></dotlottie-wc>
         </div>
-    </nav>
 
-    <main class="paper-shell paper-stack">
-        <section class="paper-sheet landing-sheet">
-            <div class="paper-content hero-grid">
-                <section class="hero-copy">
-                    <p class="micro-label">JEE / NEET practice notebook</p>
-                    <h1 class="scribble-title">Mock tests that feel written into your battle plan.</h1>
-                    <p class="pencil-copy">
-                        A paper-first practice space for full mocks, chapter drills, search, and review.
-                        No cold dashboard energy, just pencil marks, smart routing, and a mascot with a blade.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="auth.html" class="paper-button" data-flip-link>Open notebook</a>
-                        <a href="auth.html" class="paper-button" data-flip-link>Create account</a>
-                    </div>
-                    <div class="stat-row" aria-label="Platform highlights">
-                        <span><strong>180</strong> min JEE paper</span>
-                        <span><strong>200</strong> NEET questions</span>
-                        <span><strong>4x</strong> revision loops</span>
-                    </div>
-                </section>
+        <div
+          class="lottie-pos pos-upper-left"
+          data-index="1"
+        >
+          <dotlottie-wc
+            src="https://lottie.host/1cde1f2e-4d15-4ebc-8f86-5b60bb20f19d/WaoV0pLP9X.lottie"
+            autoplay
+            loop="false"
+          ></dotlottie-wc>
+        </div>
 
-                <section class="sketch-arena" aria-label="EquaPrep mascot sketch">
-                    <p class="equation eq-one">v = u + at</p>
-                    <p class="equation eq-two">pH = -log[H+]</p>
-                    <p class="equation eq-three">d/dx x^n</p>
-                    <div class="hollow-character" aria-hidden="true">
-                        <span class="motion-line line-a"></span>
-                        <span class="motion-line line-b"></span>
-                        <span class="motion-line line-c"></span>
-                        <span class="character-shadow"></span>
-                        <span class="tail"></span>
-                        <span class="cape cape-back"></span>
-                        <span class="leg leg-left"></span>
-                        <span class="leg leg-right"></span>
-                        <span class="body-wrap">
-                            <span class="torso"></span>
-                            <span class="belt"></span>
-                            <span class="sash sash-left"></span>
-                            <span class="sash sash-right"></span>
-                        </span>
-                        <span class="arm arm-left"></span>
-                        <span class="arm arm-right"></span>
-                        <span class="sword">
-                            <span class="blade"></span>
-                            <span class="guard"></span>
-                            <span class="handle"></span>
-                        </span>
-                        <span class="cape cape-front"></span>
-                        <span class="head">
-                            <span class="ear ear-left"></span>
-                            <span class="ear ear-right"></span>
-                            <span class="eye eye-left"></span>
-                            <span class="eye eye-right"></span>
-                            <span class="whisker whisker-left-a"></span>
-                            <span class="whisker whisker-left-b"></span>
-                            <span class="whisker whisker-right-a"></span>
-                            <span class="whisker whisker-right-b"></span>
-                        </span>
-                    </div>
-                </section>
+        <div
+          class="lottie-pos pos-bottom-left"
+          data-index="2"
+        >
+          <dotlottie-wc
+            src="https://lottie.host/ac60f50f-4f94-4257-a9e3-1f82b7a44801/FI2TiRaSbX.lottie"
+            autoplay
+            loop="false"
+          ></dotlottie-wc>
+        </div>
+
+        <div
+          class="lottie-pos pos-upper-right"
+          data-index="3"
+        >
+          <dotlottie-wc
+            src="https://lottie.host/e7f56a50-b33b-4107-8778-41e9834f1ba1/wvKWdg35o0.lottie"
+            autoplay
+            loop="false"
+          ></dotlottie-wc>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="studio-viewport">
+
+      <div class="studio-content-container scroll-animated-text">
+
+
+        <h2 class="studio-title" style="color:rgb(48, 32, 32)">
+          Mock tests are now
+          <br />
+          Accurate, Accessible
+          <br />
+          and Affordable
+        </h2>
+
+        <p class="studio-subtext" style="color:rgb(48, 32, 32)">
+          Driven by precision, not formula.
+          We design real-time metrics that simulate
+          the structural intensity of competitive
+          exams perfectly.
+        </p>
+
+      </div>
+
+    </section>
+
+    <section class="features-pinned-track">
+
+      <div class="features-sticky-viewport">
+
+        <div class="slide-split-container">
+
+          <div class="text-deck-wrapper">
+
+            <div
+              class="feature-text-card active-frame"
+              data-frame-index="0"
+            >
+
+              <span class="slide-number">
+                01
+              </span>
+
+              <h3 class="slide-feature-title">
+                Adaptive Mock Engines
+              </h3>
+
+              <p class="slide-desc">
+                Simulate authentic high-stress
+                evaluation models tailored perfectly
+                to structural exam weight distributions.
+              </p>
+
             </div>
-        </section>
-    </main>
 
-    <aside class="boot-note">Practice sheet 01: enter calm, leave sharper.</aside>
+            <div
+              class="feature-text-card"
+              data-frame-index="1"
+            >
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-    <script>
-        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+              <span class="slide-number">
+                02
+              </span>
 
-        function flipTo(url) {
-            if (!url || reduceMotion) {
-                window.location.href = url;
-                return;
-            }
+              <h3 class="slide-feature-title">
+                Precise Analytics
+              </h3>
 
-            document.body.classList.add("is-transitioning");
-            const turner = document.createElement("div");
-            turner.className = "page-turner";
-            turner.innerHTML = '<div class="page-turner-sheet"></div>';
-            document.body.appendChild(turner);
+              <p class="slide-desc">
+                Deconstruct historical speed 
+                patterns
+                and pinpoint <br>cognitive gaps with
+                real-time error distribution metrics.
+              </p>
 
-            if (window.gsap) {
-                gsap.fromTo(
-                    ".page-turner-sheet",
-                    { rotateY: 0, x: 0, opacity: 1 },
-                    {
-                        rotateY: -104,
-                        x: -90,
-                        opacity: 0.25,
-                        duration: 0.68,
-                        ease: "power4.inOut",
-                        transformOrigin: "left center",
-                        onComplete: () => {
-                            window.location.href = url;
-                        }
-                    }
-                );
-            } else {
-                turner.classList.add("flip-out-fallback");
-                window.setTimeout(() => {
-                    window.location.href = url;
-                }, 520);
-            }
-        }
+            </div>
 
-        document.querySelectorAll("[data-flip-link]").forEach((link) => {
-            link.addEventListener("click", (event) => {
-                const href = link.getAttribute("href");
-                if (!href || href.startsWith("#")) return;
-                event.preventDefault();
-                flipTo(href);
-            });
-        });
+            <div
+              class="feature-text-card"
+              data-frame-index="2"
+            >
 
-        if (window.gsap && !reduceMotion) {
-            gsap.from(".paper-sheet", {
-                rotateY: 8,
-                y: 22,
-                opacity: 0,
-                duration: 0.75,
-                ease: "power3.out",
-                transformOrigin: "left center"
-            });
-            gsap.from(".micro-label, .scribble-title, .pencil-copy, .hero-actions, .stat-row", {
-                y: 18,
-                opacity: 0,
-                duration: 0.65,
-                stagger: 0.06,
-                ease: "power3.out",
-                delay: 0.15
-            });
-            gsap.to(".cape-back", { rotate: -8, skewX: -4, duration: 1.8, repeat: -1, yoyo: true, ease: "sine.inOut" });
-            gsap.to(".cape-front", { rotate: 9, x: 4, duration: 1.55, repeat: -1, yoyo: true, ease: "sine.inOut" });
-            gsap.to(".sword", { rotate: -14, duration: 2.3, repeat: -1, yoyo: true, ease: "sine.inOut" });
-            gsap.to(".hollow-character", { y: -10, rotate: 0.6, duration: 2.2, repeat: -1, yoyo: true, ease: "sine.inOut" });
-            gsap.to(".eye", { opacity: 0.55, scaleX: 0.72, duration: 1.55, repeat: -1, yoyo: true, ease: "sine.inOut" });
-            gsap.to(".motion-line", { opacity: 0.85, x: -12, duration: 0.3, repeat: -1, yoyo: true, stagger: 0.08, ease: "sine.inOut" });
-        }
-    </script>
+              <span class="slide-number">
+                03
+              </span>
+
+              <h3 class="slide-feature-title">
+                Curated Vectors
+              </h3>
+
+              <p class="slide-desc">
+                No repetitive padding questions.
+                Get hyper-focused problem variants
+                verified by elite ranking instructors.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="visual-deck-wrapper">
+
+            <div
+              class="feature-visual-card active-frame"
+              data-frame-index="0"
+            >
+
+              <div class="visual-card-placeholder">
+
+                <span class="placeholder-debug-label">
+                  Adaptive Tests Preview
+                </span>
+
+                <div class="card-pinned-lottie">
+
+                  <dotlottie-wc
+                    src="https://lottie.host/bfb05d4a-30d6-4e27-a8ca-7debdf79dcd5/stplGMRlu6.lottie"
+                    autoplay
+                    loop
+                  ></dotlottie-wc>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <div
+              class="feature-visual-card"
+              data-frame-index="1"
+            >
+
+              <div class="visual-card-placeholder">
+
+                <span class="placeholder-debug-label">
+                  Analytics Dashboard
+                </span>
+
+                <div class="card-pinned-lottie">
+
+                  <dotlottie-wc
+                    src="https://lottie.host/8f653adc-27db-4f8c-8251-4a7eb2010375/aA8v7fj34o.lottie"
+                    autoplay
+                    loop
+                  ></dotlottie-wc>
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <div
+              class="feature-visual-card"
+              data-frame-index="2"
+            >
+
+              <div class="visual-card-placeholder">
+
+                <span class="placeholder-debug-label">
+                  Problem Vectors
+                </span>
+
+                <div class="card-pinned-lottie">
+
+                  <dotlottie-wc
+                    src="https://lottie.host/3041bd7c-ae3c-48f3-8843-62ac18175f41/d2hLc4RqPE.lottie"
+                    autoplay
+                    loop
+                  ></dotlottie-wc>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="insight-pinned-track">
+
+      <div class="insight-sticky-wrapper">
+
+        <div class="insight-circle-column">
+
+          <div class="progress-ring-wrapper">
+
+            <svg class="progress-ring" width="320" height="320">
+
+              <circle
+                class="ring-bg"
+                cx="160"
+                cy="160"
+                r="130"
+              ></circle>
+
+              <circle
+                class="ring-progress"
+                cx="160"
+                cy="160"
+                r="130"
+              ></circle>
+
+            </svg>
+
+            <div class="ring-inner-content">
+
+              <span class="ring-step-number">
+                01
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="insight-content-column">
+
+          <div class="insight-panel active-panel">
+
+            <span class="insight-label">
+              #1 in demands
+            </span>
+
+            <h2 class="insight-title">
+              JEE
+            </h2>
+
+            <p class="insight-desc">
+              The most accurate JEE simulation
+              engine, designed to mirror the
+              structural and cognitive demands of
+              the actual exam.
+            </p>
+
+          </div>
+
+          <div class="insight-panel">
+
+            <span class="insight-label">
+              #2 in demands
+            </span>
+
+            <h2 class="insight-title">
+              NEET
+            </h2>
+
+            <p class="insight-desc">
+              Realistic NEET mock tests with
+              precision analytics to target
+              weaknesses and optimize preparation.
+            </p>
+
+          </div>
+
+          <div class="insight-panel">
+
+            <span class="insight-label">
+              #3 in demands
+            </span>
+
+            <h2 class="insight-title">
+              BITSAT
+            </h2>
+
+            <p class="insight-desc">
+              Authentic BITSAT simulations with
+              adaptive difficulty and detailed
+              performance insights for targeted
+              improvement.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        
+        <div class="footer-left">
+          <h2 class="footer-static-text">WE HELP YOU</h2>
+          
+          <div class="footer-ticker-window">
+            <div class="footer-ticker-track">
+              <div class="ticker-item">practice</div>
+              <div class="ticker-item">analyse</div>
+              <div class="ticker-item">& conquer</div>
+              <div class="ticker-item">practice</div>
+            </div>
+          </div>
+
+          <a href="auth.html" class="footer-signup-btn">
+            Sign up now
+            <span class="footer-arrow">→</span>
+          </a>
+        </div>
+
+        <div class="footer-right">
+          
+          <div class="contact-cluster">
+            <div class="cluster-icon-ring"></div>
+            <span class="cluster-label">Instagram</span>
+            <a href="https://instagram.com/gridlinesig" target="_blank" class="cluster-value">@gridlinesig</a>
+          </div>
+
+          <div class="contact-cluster">
+            <div class="cluster-icon-ring"></div>
+            <span class="cluster-label">Email</span>
+            <a href="mailto:firstcontact@gridlines" class="cluster-value">firstcontact@gridlines</a>
+          </div>
+
+          <div class="contact-cluster">
+            <div class="cluster-icon-ring"></div>
+            <span class="cluster-label">YouTube</span>
+            <a href="https://youtube.com/gridlinesforyou" target="_blank" class="cluster-value">gridlinesforyou</a>
+          </div>
+
+        </div>
+
+      </div>
+    </footer>
+  </main>
+
+  <script src="scripts/index.js"></script>
+
 </body>
 </html>
