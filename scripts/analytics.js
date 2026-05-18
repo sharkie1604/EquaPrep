@@ -1,5 +1,15 @@
 // ==========================================
-// 1. VERTICAL ACCORDION SPA LOGIC
+// 1. BROWSER HISTORY LOCK
+// ==========================================
+// Hijacks the browser's native back button or swipe gesture. 
+// Routes the user to the dashboard instead of the submitted exam.
+window.history.pushState(null, null, window.location.href);
+window.addEventListener('popstate', function(event) {
+    window.location.replace('dashboard.html');
+});
+
+// ==========================================
+// 2. VERTICAL ACCORDION SPA LOGIC
 // ==========================================
 document.addEventListener('DOMContentLoaded', () => {
     const panes = document.querySelectorAll('.vertical-pane');
@@ -19,7 +29,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // ==========================================
-// 2. CORE ENGINE LOGIC
+// 3. CORE ENGINE LOGIC
 // ==========================================
 function getGeminiKey() {
     let key = localStorage.getItem('user_gemini_key');
